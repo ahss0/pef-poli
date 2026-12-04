@@ -82,14 +82,7 @@ export default function HomePage() {
           </div>
 
           <div className="map-wrapper">
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.090357342015!2d-46.729448684406164!3d-23.56042498468467!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce562c807a5f23%3A0x5f2bc1df6414baaf!2sAv.%20Prof.%20Almeida%20Prado%2C%20Travessa%202%2C%20N%C2%BA%2083%20-%20Cidade%20Universit%C3%A1ria%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005508-070!5e0!3m2!1spt-BR!2sbr!4v1647534312345!5m2!1spt-BR!2sbr"
-              style={{ border: 0 }}
-              allowFullScreen
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-              title="Mapa do Departamento de Engenharia de Estruturas e Geotécnica da USP"
-            ></iframe>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7314.581823833933!2d-46.735055508301194!3d-23.557993130523478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce561711108d01%3A0x4eb80256f0feffcf!2sEPUSP%20-%20Pr%C3%A9dio%20da%20Engenharia%20Civil%20-%20Edif%C3%ADcio%20Paula%20Souza!5e0!3m2!1spt-BR!2sbr!4v1796413615641!5m2!1spt-BR!2sbr" width="600" height="450" style={{ border: 0 }} allowFullScreen="" loading="lazy" referrerPolicy="strict-origin-when-cross-origin"></iframe>
           </div>
         </div>
       </section>

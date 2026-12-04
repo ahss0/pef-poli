@@ -3,7 +3,6 @@
 import { useState } from "react";
 import Link from "next/link";
 
-// Estrutura do menu — troque os "#" pelas rotas reais conforme forem criadas.
 const NAV_ITEMS = [
   { label: "Home", href: "/" },
   {
@@ -15,19 +14,24 @@ const NAV_ITEMS = [
     ],
   },
   {
-    label: "Ensino",
+    label: "Graduação",
     dropdown: [
-      { label: "Graduação", href: "/ensino/graduacao" },
-      { label: "Pós-graduação", href: "/ensino/pos-graduacao" },
-    ],
+      { label: "Disciplinas", href: "/ensino/graduacao" },
+      { label: "Iniciação Científica", href: "/pesquisa/ic" }
+    ]
+  },
+  {
+    label: "Pós-graduação",
+    dropdown: [
+      { label: "Programa", href: "/pesquisa/pos" },
+      { label: "Disciplinas", href: "/ensino/pos-graduacao" }
+    ]
   },
   {
     label: "Pesquisa", href: "/pesquisa",
     dropdown: [
       { label: "Laboratórios", href: "/pesquisa/lab" },
-      { label: "Teses, Dissertações e Monografias", href: "/pesquisa/teses" },
-      { label: "Mestrado/Doutorado", href: "/pesquisa/pos" },
-      { label: "Iniciação Científica", href: "/pesquisa/ic" }
+      { label: "Teses, Dissertações e Monografias", href: "/pesquisa/teses" }
     ],
   },
   { label: "Extensão", href: "/extensao" },
