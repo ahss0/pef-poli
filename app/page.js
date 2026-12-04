@@ -56,6 +56,13 @@ export default function HomePage() {
 
             <div className="addr">
               <p>
+                <strong>E-mail</strong>
+              </p>
+              <p>pef@usp.br</p>
+            </div>
+
+            <div className="addr">
+              <p>
                 <strong>Endereço</strong>
               </p>
               <p>Av. Professor Almeida Prado, Travessa 2, Nº 83</p>

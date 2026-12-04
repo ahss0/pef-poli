@@ -4,7 +4,6 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { fetchNoticias } from "@/lib/strapi";
 
-// Mesmo fallback usado no HeroSlider da home.
 const DEFAULT_IMAGE = "/img/slide1.jpg";
 
 export default function NewsHeroSlider() {

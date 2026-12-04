@@ -11,6 +11,7 @@ const NAV_ITEMS = [
       { label: "Organização administrativa", href: "#" },
       { label: "Funcionários", href: "/funcionarios" },
       { label: "Professores", href: "/professores" },
+      { label: "Quem somos", href: "/quem-somos" }
     ],
   },
   {

@@ -18,8 +18,10 @@ export default function Footer() {
           <div>
             <h4>Contato</h4>
             <ul>
+
               <li><a href="#">Av. Prof. Almeida Prado, Travessa 2, Nº 83</a></li>
               <li><a href="#">Cidade Universitária, São Paulo-SP</a></li>
+              <li><a href="#">pef@usp.br</a></li>
               <li><a href="#">Tel: +55 (11) 3091-5234</a></li>
             </ul>
           </div>
