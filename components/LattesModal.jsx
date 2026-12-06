@@ -61,7 +61,7 @@ export default function LattesModal({ professor, onClose }) {
 
     fetch(`/api/lattes/${lattesId}`)
       .then((res) => {
-        if (!res.ok) throw new Error("Erro ao carregar dados da USP Aberta");
+        if (!res.ok) throw new Error("A USPAberta ainda não tem os dados acadêmicos desse professor");
         return res.json();
       })
       .then((resData) => {
@@ -84,7 +84,7 @@ export default function LattesModal({ professor, onClose }) {
   if (!professor) return null;
 
   const productions = data?.productions || [];
-  productions.sort((a, b) => (b.year - a.year));
+  productions.sort((a, b) => (a.year - b.year));
 
   //grafico de barras
   const prodByYear = productions.reduce((acc, item) => {
@@ -163,7 +163,6 @@ export default function LattesModal({ professor, onClose }) {
 
           {error && (
             <div className="lattes-status error">
-              Não foi possível carregar os dados via API.
               {error}
             </div>
           )}
