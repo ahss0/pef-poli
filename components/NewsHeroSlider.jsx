@@ -8,7 +8,7 @@ const DEFAULT_IMAGE = "/img/slide1.jpg";
 
 export default function NewsHeroSlider() {
   const [noticias, setNoticias] = useState([]);
-  const [status, setStatus] = useState("loading"); // "loading" | "ready" | "error" | "empty"
+  const [status, setStatus] = useState("loading");
   const [currentIndex, setCurrentIndex] = useState(0);
 
   useEffect(() => {

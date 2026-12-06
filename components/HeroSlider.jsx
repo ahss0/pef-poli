@@ -4,19 +4,16 @@ import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { fetchNoticias } from "@/lib/strapi";
 
-// Imagem exibida quando a notícia não tem campo "imagem" preenchido no Strapi.
-// Coloque um arquivo em public/img/slide-default.jpg.
 const DEFAULT_IMAGE = "/img/slide1.jpg";
 
 const AUTO_INTERVAL = 5000;
 
 export default function HeroSlider() {
   const [noticias, setNoticias] = useState([]);
-  const [status, setStatus] = useState("loading"); // "loading" | "ready" | "error" | "empty"
+  const [status, setStatus] = useState("loading");
   const [currentIndex, setCurrentIndex] = useState(0);
   const timerRef = useRef(null);
 
-  // Busca as notícias em destaque assim que o componente monta.
   useEffect(() => {
     let cancelled = false;
 
@@ -59,7 +56,6 @@ export default function HeroSlider() {
     }, AUTO_INTERVAL);
   }
 
-  // Autoplay e navegação por teclado só fazem sentido depois que as notícias chegam.
   useEffect(() => {
     if (status !== "ready") return;
 
@@ -80,7 +76,6 @@ export default function HeroSlider() {
       stopAutoPlay();
       document.removeEventListener("keydown", handleKeyDown);
     };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [status, noticias.length]);
 
   function handlePrev(e) {
@@ -109,7 +104,6 @@ export default function HeroSlider() {
     );
   }
 
-  // Sem notícias em destaque ou erro na API: não quebra a página, só não renderiza o slider.
   if (status === "error" || status === "empty") {
     return null;
   }

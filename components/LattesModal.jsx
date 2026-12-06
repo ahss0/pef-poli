@@ -78,13 +78,15 @@ export default function LattesModal({ professor, onClose }) {
       active = false;
     };
   }, [lattesId]);
+  // Processamento dos dados obtidos para alimentar os gráficos
+  // Processamento dos dados obtidos para alimentar os gráficos
 
   if (!professor) return null;
 
-  // Processamento dos dados obtidos para alimentar os gráficos
   const productions = data?.productions || [];
+  productions.sort((a, b) => (b.year - a.year));
 
-  // 1. Gráfico de Barras: Produções por Ano
+  //grafico de barras
   const prodByYear = productions.reduce((acc, item) => {
     if (item.year) acc[item.year] = (acc[item.year] || 0) + 1;
     return acc;
@@ -104,7 +106,7 @@ export default function LattesModal({ professor, onClose }) {
     ],
   };
 
-  // 2. Gráfico de Rosca: Tipos de Publicação
+  //grafico de rosca
   const prodByType = productions.reduce((acc, item) => {
     const typeLabel = item.type || "Outros";
     acc[typeLabel] = (acc[typeLabel] || 0) + 1;
@@ -188,7 +190,6 @@ export default function LattesModal({ professor, onClose }) {
                 </div>
               </div>
 
-              {/* Visualização Visual (Gráficos) */}
               <div className="charts-grid">
                 <div className="chart-box">
                   <h4>Evolução Anual</h4>
@@ -240,7 +241,7 @@ export default function LattesModal({ professor, onClose }) {
                 </section>
               )}
 
-              {/* Lista das Produções Mais Recentes */}
+              {/* produções recentes */}
               <section className="lattes-section">
                 <h3>Últimas Produções</h3>
                 <ul className="recent-productions">

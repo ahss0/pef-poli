@@ -47,8 +47,6 @@ export default function LabCard({ lab, onOpen }) {
         </div>
       </dl>
 
-      {/* O botão "estica" sobre o card inteiro via ::after (ver CSS),
-          então o card todo é clicável sem aninhar links dentro de <button>. */}
       <button
         type="button"
         className="lab-card-open"
