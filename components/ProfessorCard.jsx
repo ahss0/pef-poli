@@ -2,7 +2,7 @@
 
 export default function ProfessorCard({ professor, onOpenLattes }) {
 
-  const { nome, telefone, lattes, site, email, linkedin, foto } = professor;
+  const { nome, telefone, lattes, site, email, linkedin, foto, carreira } = professor;
 
   function handleCardClick() {
     if (lattes) onOpenLattes(professor);
