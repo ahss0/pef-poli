@@ -33,6 +33,7 @@ export default function ProfessorCard({ professor, onOpenLattes }) {
       </div>
 
       <h3>{nome}</h3>
+      <p>{email}</p>
       {telefone && <p>Tel: {telefone}</p>}
 
       <div className="prof-links">
@@ -66,11 +67,7 @@ export default function ProfessorCard({ professor, onOpenLattes }) {
             LinkedIn
           </a>
         )}
-        {email && (
-          <a href={`mailto:${email}`} onClick={(e) => e.stopPropagation()}>
-            Email
-          </a>
-        )}
+
       </div>
     </div>
   );
