@@ -33,6 +33,7 @@ export default function ProfessorCard({ professor, onOpenLattes }) {
       </div>
 
       <h3>{nome}</h3>
+      <h3>{carreira}</h3>
       <p>{email}</p>
       {telefone && <p>Tel: {telefone}</p>}
 
