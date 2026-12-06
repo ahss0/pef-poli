@@ -78,13 +78,11 @@ export default function LattesModal({ professor, onClose }) {
       active = false;
     };
   }, [lattesId]);
-  // Processamento dos dados obtidos para alimentar os gráficos
-  // Processamento dos dados obtidos para alimentar os gráficos
 
   if (!professor) return null;
 
   const productions = data?.productions || [];
-  productions.sort((a, b) => (a.year - b.year));
+  productions.sort((a, b) => (b.year - a.year));
 
   //grafico de barras
   const prodByYear = productions.reduce((acc, item) => {
