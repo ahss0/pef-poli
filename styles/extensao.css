@@ -10,13 +10,6 @@
   padding: 20px;
 }
 
-.extensao h1 {
-  font-size: 2.5rem;
-  color: #2c3e50;
-  margin-bottom: 24px;
-  line-height: 1.2;
-}
-
 /* Botão "Clique aqui" (mesmo visual do botão do hero) */
 .extensao .btn {
   display: inline-block;
@@ -42,7 +35,7 @@
 .extensao p {
   font-size: 1.4rem;
   line-height: 1.8;
-  color: #555;
+  color: var(--cinza);
   margin-bottom: 16px;
   text-align: justify;
 }

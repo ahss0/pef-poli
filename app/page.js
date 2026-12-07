@@ -7,7 +7,6 @@ export const metadata = {
 export default function HomePage() {
   return (
     <>
-      {/* Hero e Notícias lado a lado em telas largas; empilhados quando não couberem */}
       <div className="home-top-grid">
         <HeroSlider />
 

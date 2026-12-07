@@ -1,6 +1,5 @@
 import LabsGrid from "@/components/LabsGrid";
 
-// Dados hardcoded (não vêm do Strapi) — laboratórios vinculados ao PEF.
 const laboratorios = [
   {
     sigla: "LEM",
@@ -35,7 +34,7 @@ const laboratorios = [
     telefone: "(11) 3091-5498",
     emails: ["jjnader@usp.br", "avesani@usp.br"],
     site: "lms.poli.usp.br",
-    siteUrl: "https://lms.poli.usp.br/",
+    siteUrl: "https://sites.usp.br/lms/laboratorio/",
     descricao: "O LMS realiza ensaios de caracterização, preparação de amostras, ensaios especiais, oficina mecânica, oficina eletrônica e ainda duas áreas externas para ensaios em maior escala. O campo experimental tem sido objeto de diversas pesquisas nas áreas de fundações, contenção e estabilidade de taludes. Dentre os equipamentos disponíveis, destacam-se: três sistemas de controle e aquisição de dados para câmaras triaxiais de trajetória de tensão (Bishop-Wesley), célula de adensamento de deformação controlada, prensas para ensaios de cisalhamento direto, ensaio de palheta de laboratório, prensas de cisalhamento direto com sistema de aquisição de dados, câmara triaxial para ensaios cíclicos com controle e aquisição de dados automáticos, sistema de ensaios de permeabilidade de parede flexível, sistemas para ensaios de difusão, dispersão (coluna) e adsorção (em lote), sistema para ensaios de permeabilidade ao ar, equipamentos para determinação da curva de retenção e sistema para ensaio de permeabilidade ao ar. Para estudos in-situ, o LMS possui os seguintes equipamentos: pressiômetro autoperfurante, tensiômetros, medidores de teor de umidade, temperatura e inclinômetro. O LMS possui uma longa história de contribuições para o desenvolvimento técnico-científico da Geotecnia Nacional. Em particular, pode-se destacar os estudos pioneiros em solos tropicais, que tiveram importância fundamental nos projetos e construções de barragens no Brasil.",
     palavrasChave: [],
   },
@@ -47,7 +46,7 @@ const laboratorios = [
     telefone: "(11) 3091-0648",
     emails: ["lmo@usp.br"],
     site: "lmo.poli.usp.br",
-    siteUrl: "https://lmo.poli.usp.br/",
+    siteUrl: "https://sites.usp.br/ppgen/laboratorio-de-mecanica-offshore-lmo/",
     descricao: "O Laboratório de Mecânica Offshore é um grupo de pesquisa multidepartamental, no qual atuam docentes de diversos departamentos e programas de pós-graduação da Poli. O Laboratório tem como objetivo fazer pesquisas teóricas e aplicadas em temas relativos à engenharia oceânica, abrangendo desde análises estruturais estáticas e projetos de sistemas de amarração de corpos flutuantes a problemas de interação fluido-estrutura e do comportamento estrutural de sistemas da engenharia offshore. O laboratório também desenvolve estudos com foco em controle passivo de vibrações e aproveitamento de energia a partir de vibrações induzidas pelo escoamento. O LMO possui diversos equipamentos disponíveis, incluindo máquinas para caracterização de propriedades mecânicas de materiais, uma impressora 3D, ferramentas diversas, um sistema óptico de monitoração de deslocamentos completo (para ser utilizado tanto em ar quanto em água) e uma mesa vibratória. Ele também dispõe de duas máquinas MTS para ensaios de tração e fadiga, uma sala para instrumentação com diversos sensores, uma máquina para ensaios de mangueiras pressurizadas, além de uma série de recursos computacionais. No último edital da Reitoria, ganhamos um túnel de vento de última geração, a ser instalado até o fim de 2026 (previsão). Atualmente, o LMO trabalha em projetos envolvendo análise dinâmica de estruturas utilizadas no transporte de óleo e gás do leito marinho para a superfície (projetos apoiados pela iniciativa privada e, um deles, em conjunto com um grupo da Escola de Engenharia de São Carlos). Existem também projetos apoiados pela indústria envolvendo comportamento mecânico de cabos de potência, além de um Projeto Temático FAPESP em dinâmica não linear de sistemas de engenharia. O laboratório já liderou ou participou de projetos de certificação e de dinâmica de estruturas de exploração de petróleo, outros que envolviam a análise de sistemas de amarração de navios e plataformas, de um projeto de análise da resposta de sensores geofísicos em operações de reboque, dentre outras iniciativas. O Centro de Dinâmica Não Linear Aplicada à Engenharia (NoDE) é um grupo de pesquisa criado em 2024, por ocasião do Projeto Temático FAPESP, que está abrigado no LMO, compartilhando equipamentos. Até o momento, aglutina-se trabalhos do Projeto Temático, bem como iniciativas em dinâmica não linear teórica e aplicada, com ênfase em controle de vibrações e aproveitamento de energia. Pretende-se que o NoDE desenvolva pesquisas apoiadas pela iniciativa privada em breve.",
     palavrasChave: [
       "mecânica offshore",

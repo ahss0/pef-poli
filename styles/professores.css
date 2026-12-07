@@ -2,11 +2,11 @@
 .prof-status {
   text-align: center;
   padding: 2rem 0;
-  color: #666;
+  color: var(--cinza);
 }
 
 .prof-status--erro {
-  color: #b00020;
+  color: var(--vermelho);
 }
 
 .prof-grid {
@@ -22,12 +22,12 @@
       padding: 25px;
       border-radius: 12px;
       box-shadow: 0 4px 15px rgba(0,0,0,0.05);
-      border: 1px solid #e1e1e1;
+      border: 1px solid var(--cinza-claro);
       transition: transform 0.3s ease;
       text-align: center;
     }
     .prof-card:hover { transform: translateY(-5px); }
-    .prof-card h3 { color: var(--azul-poli); margin-bottom: 15px; }
+    .prof-card h3 { color: var(--azul-escuro); margin-bottom: 15px; }
 
     .prof-photo {
       width: 110px;
@@ -35,8 +35,8 @@
       margin: 0 auto 15px;
       border-radius: 50%;
       overflow: hidden;
-      background: #e9edf5;
-      border: 1px solid #dbe1ec;
+      background: var(--cinza-claro);
+      border: 1px solid var(--cinza-claro);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -50,7 +50,7 @@
     .prof-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 15px; }
     .prof-links a {
       font-size: 0.8rem;
-      background: #f0f3fa;
+      background: var(--fundo-suave);
       padding: 5px 12px;
       border-radius: 20px;
       color: var(--azul);

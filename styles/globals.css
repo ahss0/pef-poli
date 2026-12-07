@@ -12,6 +12,9 @@
       --cinza-claro: #E8ECF2;
       --branco: #FFFFFF;
       --azul-poli: #212e5b;
+      --fundo-suave: #F5F7FC;
+      --titulo-pagina: 2.2rem;
+      --titulo-secao: 1.5rem;
       --fonte: 'Barlow', 'Helvetica Neue', Helvetica, Arial, sans-serif;
       --radius: 6px;
       --transition: 0.25s ease;
@@ -39,6 +42,26 @@
       list-style: none;
     }
     
+    /* ===== TÍTULOS (padrão de todas as páginas) ===== */
+    h1,
+    .noticia-detail-titulo {
+      font-size: var(--titulo-pagina);
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: var(--titulo-secao);
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    @media (max-width: 600px) {
+      :root {
+        --titulo-pagina: 1.8rem;
+        --titulo-secao: 1.3rem;
+      }
+    }
+
     /* ===== CONTAINER FULL-WIDTH ===== */
     .container {
       width: 100%;
@@ -67,7 +90,7 @@
       padding: 72px 0;
     }
     .section--alt {
-      background: #F5F7FC;
+      background: var(--fundo-suave);
     }
     .link-arrow {
       display: inline-flex;
@@ -252,7 +275,7 @@
       position: relative;
     }
     .dropdown a:hover {
-      background: #F0F3FA;
+      background: var(--fundo-suave);
       color: var(--azul);
       padding-left: 20px;
     }
@@ -275,7 +298,7 @@
     /* ===== HERO COM SLIDES ===== */
     .hero-wrapper {
       padding: 80px 90px;
-      background: #F5F7FC;
+      background: var(--fundo-suave);
     }
     .hero {
       position: relative;
@@ -416,7 +439,7 @@
       align-items: stretch;
       gap: 32px;
       padding: 40px 50px;
-      background: #F5F7FC;
+      background: var(--fundo-suave);
     }
     .home-top-grid .hero-wrapper {
       padding: 0;
@@ -459,7 +482,7 @@
       }
       .home-top-grid .hero-wrapper {
         padding: 80px 90px;
-        background: #F5F7FC;
+        background: var(--fundo-suave);
       }
       .home-top-grid .news-panel {
         box-shadow: none;
@@ -913,3 +936,41 @@
 
 
 
+    /* ===== ENSINO: LINKS DE DISCIPLINAS ===== */
+    .container.grad,
+    .container.pos {
+      min-height: 75vh;
+      display: flex;
+      flex-direction: column;
+      padding-top: 64px;
+      padding-bottom: 64px;
+    }
+    .grad-intro p,
+    .pos-intro p {
+      font-size: clamp(1.15rem, 2vw, 1.5rem);
+      color: var(--cinza);
+      max-width: 900px;
+    }
+    .ensino-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 40px 64px;
+      margin-top: 40px;
+    }
+    .ensino-links li {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 16px;
+    }
+    .ensino-links a {
+      padding: 16px 28px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--branco);
+      background: var(--azul-poli);
+      border-radius: var(--radius);
+    }
+    .ensino-links a:hover {
+      background: var(--azul);
+    }

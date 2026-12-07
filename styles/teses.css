@@ -23,11 +23,10 @@
   gap: 0.75rem;
   flex-wrap: wrap;
   padding-bottom: 0.6rem;
-  border-bottom: 1px solid #e2e6ea;
+  border-bottom: 1px solid var(--cinza-claro);
 }
 .teses-area-header h2 {
   margin: 0;
-  font-size: 1.5rem;
 }
 .teses-area-header a {
   font-size: 1rem;
@@ -40,7 +39,7 @@
   height: 80vh;
   min-height: 640px;
   max-height: 900px;
-  border: 3px solid #e2e6ea;
+  border: 3px solid var(--cinza-claro);
   border-radius: 10px;
 }
 
