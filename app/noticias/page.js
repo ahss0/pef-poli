@@ -10,14 +10,7 @@ export default function ExtensaoPage() {
         <section className="section home-news-section" aria-labelledby="noticias-title">
           <div className="news-panel">
             <div className="section-head">
-              <iframe
-                className="news-iframe"
-                src="https://widgets.sociablekit.com/linkedin-profile-posts/iframe/25706836"
-                frameBorder="0"
-                width="100%"
-                height="1500px"
-              ></iframe>
-            </div>
+              <iframe src="https://widgets.sociablekit.com/linkedin-page-posts/iframe/25734917" frameBorder="0" width="100%" height="1000px"></iframe>            </div>
           </div>
         </section>
       </section >

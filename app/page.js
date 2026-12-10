@@ -26,14 +26,7 @@ export default function HomePage() {
                   Ver perfil no LinkedIn →
                 </a>
               </div>
-              <iframe
-                className="news-iframe"
-                src="https://widgets.sociablekit.com/linkedin-profile-posts/iframe/25706836"
-                frameBorder="0"
-                width="100%"
-                height="1000px"
-              ></iframe>
-            </div>
+              <iframe src="https://widgets.sociablekit.com/linkedin-page-posts/iframe/25734917" frameBorder="0" width="100%" height="1000px"></iframe>            </div>
           </div>
         </section>
       </div>
