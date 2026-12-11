@@ -8,7 +8,7 @@ const NAV_ITEMS = [
   {
     label: "Quem somos",
     dropdown: [
-      { label: "Organização administrativa", href: "#" },
+      //{ label: "Organização administrativa", href: "#" },
       { label: "Funcionários", href: "/funcionarios" },
       { label: "Professores", href: "/professores" },
       { label: "Quem somos", href: "/quem-somos" }
