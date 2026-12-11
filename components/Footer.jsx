@@ -1,6 +1,3 @@
-// components/Footer.jsx
-// Componente estático — sem interatividade, então pode ficar
-// como Server Component (sem "use client").
 export default function Footer() {
   return (
     <footer>

@@ -10,7 +10,7 @@ export default function HomePage() {
       <div className="home-top-grid">
         <HeroSlider />
 
-        {/* ===== NOTÍCIAS (LinkedIn Widget) ===== */}
+        {/* ===== NOTÍCIAS ===== */}
         <section className="section home-news-section" aria-labelledby="noticias-title">
           <div className="container">
             <div className="news-panel">
@@ -26,7 +26,14 @@ export default function HomePage() {
                   Ver perfil no LinkedIn →
                 </a>
               </div>
-              <iframe src="https://widgets.sociablekit.com/linkedin-page-posts/iframe/25734917" frameBorder="0" width="100%" height="1000px"></iframe>            </div>
+              <iframe
+                className="news-iframe"
+                src="https://widgets.sociablekit.com/linkedin-page-posts/iframe/25734917"
+                title="Publicações do PEF no LinkedIn"
+                frameBorder="0"
+                width="100%"
+              ></iframe>
+            </div>
           </div>
         </section>
       </div>

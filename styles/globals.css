@@ -445,6 +445,14 @@
       padding: 0;
       background: transparent;
     }
+    /* o slider preenche toda a altura da linha, igual ao painel de notícias */
+    .home-top-grid .hero-wrapper {
+      display: flex;
+    }
+    .home-top-grid .hero-wrapper .hero {
+      flex: 1;
+      width: 100%;
+    }
     .home-top-grid .home-news-section {
       padding: 0;
     }
@@ -467,8 +475,9 @@
       margin-bottom: 16px;
     }
     .home-top-grid .news-iframe {
+      display: block;
       flex: 1;
-      min-height: 0;
+      min-height: 0;   /* o conteúdo do iframe rola dentro dele, sem esticar o painel */
       border: 0;
     }
 

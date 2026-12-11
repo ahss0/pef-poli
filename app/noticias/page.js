@@ -5,7 +5,7 @@ export default function ExtensaoPage() {
   return (
     <main>
       <section className="container extensao">
-        <h1>Noticias</h1>
+        <h1>Notícias</h1>
         <NewsHeroSlider />
         <section className="section home-news-section" aria-labelledby="noticias-title">
           <div className="news-panel">

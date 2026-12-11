@@ -175,7 +175,7 @@ export default function LattesModal({ professor, onClose }) {
                 </section>
               )}
 
-              {/* Métricas Numéricas Rápidas */}
+              {/* métricas numéricas */}
               <div className="metrics-grid">
                 <div className="metric-card">
                   <span className="metric-value">{productions.length}</span>
@@ -224,7 +224,7 @@ export default function LattesModal({ professor, onClose }) {
                 </div>
               </div>
 
-              {/* Principais Coautores */}
+              {/* principais coautores */}
               {coauthors.length > 0 && (
                 <section className="lattes-section">
                   <h3>Principais Colaboradores</h3>
